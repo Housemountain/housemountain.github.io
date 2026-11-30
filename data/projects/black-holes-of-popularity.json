@@ -1,0 +1,19 @@
+{
+  "order": -8,
+  "title": "Black Holes of Popularity",
+  "role": "Data Scientist / Unity Developer · Johannes Kepler University, Linz",
+  "period": "Jul 2022 – Sep 2022",
+  "description": "Data Scientist and Unity Developer on the Black Holes of Popularity project for the Ars Electronica Festival.",
+  "image": "images/projects/black-holes-of-popularity.svg",
+  "imageAlt": "Black Holes of Popularity",
+  "tags": [
+    "Ars Electronica",
+    "Data Science",
+    "Unity"
+  ],
+  "categories": [
+    "Research",
+    "Installation"
+  ],
+  "link": "https://ars.electronica.art/planetb/en/black-holes-of-popularity/"
+}

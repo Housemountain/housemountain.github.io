@@ -1,0 +1,19 @@
+{
+  "title": "Music",
+  "heading": "My Music Recommendations",
+  "subtitle": "Find out what I would recommend to you and listen to it.",
+  "wheelTitle": "Pick a color",
+  "wheelHint": "Drag the dot around the wheel – or type a hex value.",
+  "wheelAriaLabel": "Colour wheel. Use the arrow keys to change the colour.",
+  "brightnessLabel": "Brightness",
+  "hexLabel": "Hex colour",
+  "resultTemplate": "For {intent}, I would recommend {song} by {artist}.",
+  "startColor": "#FB9D52",
+  "matchLabel": "{percent}% match",
+  "yourColorLabel": "Your color",
+  "songColorLabel": "Song color",
+  "listenLabel": "Listen on Deezer",
+  "alsoCloseLabel": "Also close to this color",
+  "alsoCloseCount": 3,
+  "emptyText": "No songs yet – add a JSON file to data/music/."
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Portfolio",
+  "heading": "Portfolio",
+  "subtitle": "Research, art projects and publications.",
+  "filterLabel": "Category",
+  "categories": [
+    "All",
+    "Research",
+    "Installation",
+    "Music",
+    "UX/UI",
+    "Visual Design"
+  ],
+  "emptyText": "No projects in this category yet.",
+  "publications": {
+    "title": "Research Publications",
+    "text": "My papers and citations are listed on Google Scholar.",
+    "buttonLabel": "View on Google Scholar",
+    "url": "https://scholar.google.com/citations?user=roLbDgIAAAAJ&hl=en&oi=ao"
+  }
+}

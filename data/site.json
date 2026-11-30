@@ -1,0 +1,28 @@
+{
+  "name": "Anna",
+  "tagline": "Designer & Creative Thinker",
+  "headerNote": "A personal portfolio for a brighter tomorrow",
+  "nav": [
+    {
+      "label": "Home",
+      "href": "index.html",
+      "page": "home"
+    },
+    {
+      "label": "Music",
+      "href": "music.html",
+      "page": "music"
+    },
+    {
+      "label": "Portfolio",
+      "href": "portfolio.html",
+      "page": "portfolio"
+    },
+    {
+      "label": "Contact",
+      "href": "contact.html",
+      "page": "contact"
+    }
+  ],
+  "footer": "© 2026 Anna · Made with soft colors and big ideas."
+}

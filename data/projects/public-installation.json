@@ -1,0 +1,16 @@
+{
+  "order": 4,
+  "title": "Public Installation",
+  "description": "Creating immersive experiences in public spaces.",
+  "image": "images/projects/public-installation.svg",
+  "imageAlt": "Public Installation",
+  "tags": [
+    "Installation",
+    "Spatial Design",
+    "Public Art"
+  ],
+  "categories": [
+    "Installation"
+  ],
+  "link": ""
+}

@@ -1,0 +1,19 @@
+{
+  "order": -10,
+  "title": "Breaking News: Wolpertinger sighted in Linz!",
+  "role": "Co Project Investigator / Backend Developer · Johannes Kepler University, Linz",
+  "period": "April 2025 – Sep 2025",
+  "description": "Co Project Investigator and Backend Developer on the Ars Electronica Festival 2025 project “Breaking News: Wolpertinger sighted in Linz!”.",
+  "image": "images/projects/wolpertinger-linz.svg",
+  "imageAlt": "Breaking News: Wolpertinger sighted in Linz!",
+  "tags": [
+    "Ars Electronica",
+    "Art",
+    "Backend"
+  ],
+  "categories": [
+    "Research",
+    "Installation"
+  ],
+  "link": "https://ars.electronica.art/panic/de/view/breaking-news-wolpertinger-sighted-in-linz-21538ddb450c81688008f25eea2b6ae9/"
+}

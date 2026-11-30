@@ -1,0 +1,19 @@
+{
+  "order": -9,
+  "title": "Hack the Hat",
+  "role": "Project Investigator / Developer / Data Scientist · Johannes Kepler University, Linz",
+  "period": "April 2024 – Sep 2024",
+  "description": "Project Investigator, Data Scientist and Backend Developer on Hack the Hat for the Ars Electronica Festival 2024.",
+  "image": "images/projects/hack-the-hat.svg",
+  "imageAlt": "Hack the Hat",
+  "tags": [
+    "Ars Electronica",
+    "Data Science",
+    "Backend"
+  ],
+  "categories": [
+    "Research",
+    "Installation"
+  ],
+  "link": "https://ars.electronica.art/hope/en/hack-the-hat/"
+}

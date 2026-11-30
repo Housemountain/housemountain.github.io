@@ -1,0 +1,17 @@
+{
+  "order": 2,
+  "title": "Visual Research",
+  "description": "Turning complex data into clear and engaging visual stories.",
+  "image": "images/projects/visual-research.svg",
+  "imageAlt": "Visual Research",
+  "tags": [
+    "Research",
+    "Visual Design",
+    "Data Viz"
+  ],
+  "categories": [
+    "Research",
+    "Visual Design"
+  ],
+  "link": ""
+}

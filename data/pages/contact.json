@@ -1,0 +1,14 @@
+{
+  "title": "Contact",
+  "heading": "Contact me",
+  "headline": "I’d love to hear from you.",
+  "text": "Whether you have a question, a project idea, or just want to say hello, feel free to reach out.",
+  "email": "contactme@anna.com",
+  "collab": {
+    "title": "Let’s work together!",
+    "text": "I’m available for freelance projects and interesting collaborations.",
+    "buttonLabel": "Get in Touch"
+  },
+  "image": "images/contact.svg",
+  "imageAlt": "Anna working on her laptop"
+}

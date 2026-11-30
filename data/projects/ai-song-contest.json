@@ -1,0 +1,19 @@
+{
+  "order": -7,
+  "title": "AI Song Contest",
+  "role": "Music and Lyrics Generation",
+  "period": "Summer Semester 2022",
+  "description": "Worked on music and lyrics generation for the AI Song Contest (team “copewithus”).",
+  "image": "images/projects/ai-song-contest.svg",
+  "imageAlt": "AI Song Contest",
+  "tags": [
+    "AI",
+    "Music",
+    "Lyrics Generation"
+  ],
+  "categories": [
+    "Research",
+    "Music"
+  ],
+  "link": "https://www.aisongcontest.com/participants-2022/copewithus"
+}
