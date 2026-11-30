@@ -1,7 +1,7 @@
 {
   "name": "Anna",
-  "tagline": "Designer & Creative Thinker",
-  "headerNote": "A personal portfolio for a brighter tomorrow",
+  "tagline": "Researcher & Creative Thinker",
+  "headerNote": "A personal portfolio for a more fun",
   "nav": [
     {
       "label": "Home",
@@ -24,5 +24,5 @@
       "page": "contact"
     }
   ],
-  "footer": "© 2026 Anna · Made with soft colors and big ideas."
+  "footer": "© 2026 Anna · Made with soft colors."
 }

@@ -156,7 +156,7 @@ async function renderPortfolio(p) {
 
   app.replaceChildren(
     pageHead(p),
-    h('div', { class: 'container page-body' }, filters, grid, publicationsBanner(p.publications))
+    h('div', { class: 'container page-body' }, publicationsBanner(p.publications)), filters, grid
   );
   draw();
 }
