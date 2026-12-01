@@ -2,25 +2,25 @@
   "title": "Home",
   "hero": {
     "title": "Who is Anna?",
-    "text": "I’m a designer who loves creating meaningful experiences through art, technology and people. Turning ideas into real world impact.",
+    "text": "I’m a researcher who loves creating meaningful experiences through art, technology and people. Exploring the perception of music.",
     "buttonLabel": "Learn More",
     "buttonLink": "#what-i-do",
-    "image": "images/profile.svg",
+    "image": "images/profile.jpg",
     "imageAlt": "Portrait of Anna",
     "note": [
-      "Soft colors.",
-      "Big ideas."
+      "Research.",
+      "Create Experiences."
     ]
   },
   "whatIDo": {
     "title": "What I Do",
-    "subtitle": "Combining creativity, empathy, and technology to create human-centered experiences.",
+    "subtitle": "Researching",
     "linkLabel": "See My Work",
     "linkHref": "portfolio.html"
   },
   "musicCta": {
     "title": "Explore My Music Recommendations",
-    "text": "Pick a color on the wheel and I’ll tell you which song I’d listen to – and why.",
+    "text": "Let me recommend you a song based on your color choice.",
     "buttonLabel": "Open the color wheel",
     "buttonLink": "music.html",
     "swatches": [
