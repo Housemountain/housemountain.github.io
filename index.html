@@ -1,19 +1,39 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Anna</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who is Anna?</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
-<body data-page="home">
-  <header id="site-header" class="site-header"></header>
-  <main id="app"><p class="loading">Loading…</p></main>
-  <footer id="site-footer" class="site-footer"></footer>
-  <noscript><p class="loading">This site needs JavaScript to show its content.</p></noscript>
-  <script type="module" src="js/app.js"></script>
+<body>
+<nav aria-label="Sections"><a href="#home">Home</a><a href="#about-me">About me</a><a href="#projects">Projects</a><a href="#say-hello">Contact</a></nav>
+<main>
+<section id="home">
+  <div class="bloom" data-flower="home"></div>
+  <h1 id="name"></h1>
+  <p id="intro"></p>
+  <p><strong>What brings you here?</strong></p>
+  <div class="intent"><a href="#about-me">I’m curious about you</a><a href="#projects">I want the research</a><a href="#say-hello">I need a partner in crime</a></div>
+</section>
+<section id="about-me"><div class="row">
+  <div class="bloom" data-flower="about"></div>
+  <div><h2>About me</h2><p id="about"></p><ul class="tags" id="tags"></ul><div class="card"><h3>My thesis</h3><p id="thesis"></p></div></div>
+</div></section>
+<section id="projects">
+  <div class="row"><div><h2>Projects</h2><p>Small steps, steadily. What I have been working on.</p></div><div class="bloom" data-flower="projects"></div></div>
+  <div class="grid" id="project-list"></div>
+</section>
+<section id="say-hello">
+  <div class="bloom" data-flower="contact"></div>
+  <h2>Say hello</h2>
+  <p id="contact-text"></p>
+  <p class="mail" id="addr"></p>
+  <button class="copy" id="copy">Copy email</button>
+</section>
+</main>
+<script src="content.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
