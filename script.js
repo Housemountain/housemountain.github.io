@@ -14,7 +14,9 @@ SITE.projects.forEach(p => {
   $('project-list').appendChild(card);
 });
 const mail = Object.assign(document.createElement('a'), {textContent: SITE.email, href: 'mailto:' + SITE.email});
+const webpage= Object.assign(document.createElement('a'), {textContent: SITE.webpageText, href: SITE.webpage});
 $('addr').appendChild(mail);
+$('institute-webpage').appendChild(webpage);
 
 // flowers: 12 evenly spaced petals
 function petals(){
@@ -38,32 +40,34 @@ document.querySelectorAll('.bloom').forEach(el => {
     const photo = svg.querySelector('image');
     photo.setAttribute('href', SITE.photo);
     photo.setAttribute('aria-label', 'Profile picture');
-  }
-  const src = empty ? '' : SITE.flowers[key === 'home' ? 'homeSticker' : key];
-  if (!src) return;
-  const spot = key === 'home' ? {x: 40, y: 46, s: 92} : {x: -52, y: -52, s: 104};
-  const g = document.createElementNS(NS, 'g'), pet = document.createElementNS(NS, 'image');
-  if (key === 'home') {
-    const back = document.createElementNS(NS, 'circle');
-    Object.entries({cx: 86, cy: 92, r: 52, fill: '#f7f2df'}).forEach(([a, v]) => back.setAttribute(a, v));
-    g.appendChild(back);
   } else {
+    const src = empty ? '' : SITE.flowers[key === 'home' ? 'homeSticker' : key];
+    if (!src) return;
+    const spot = key === 'home' ? {x: 40, y: 46, s: 92} : {x: -52, y: -52, s: 104};
+    const g = document.createElementNS(NS, 'g'), pet = document.createElementNS(NS, 'image');
+    //if (key === 'home') {
+    //  const back = document.createElementNS(NS, 'circle');
+    //  Object.entries({cx: 86, cy: 92, r: 52, fill: '#f7f2df'}).forEach(([a, v]) => back.setAttribute(a, v));
+    //  g.appendChild(back);
+    //} else {
     Object.entries({
-      href: src,
-      x: spot.x,
-      y: spot.y,
-      width: spot.s,
-      height: spot.s
+        href: src,
+        x: spot.x,
+        y: spot.y,
+        width: spot.s,
+        height: spot.s
     }).forEach(([a, v]) => pet.setAttribute(a, v));
     pet.setAttribute('class', 'pet');
     pet.addEventListener('click', () => {
-      pet.classList.remove('wig');
-      pet.getBoundingClientRect();
-      pet.classList.add('wig');
+        pet.classList.remove('wig');
+        pet.getBoundingClientRect();
+        pet.classList.add('wig');
     });
     g.appendChild(pet);
     svg.appendChild(g);
+
   }
+
 });
 
 // lets a tap count as hover on phones

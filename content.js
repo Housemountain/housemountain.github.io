@@ -5,11 +5,10 @@ const SITE = {
   intro: "I research why we listen to music, and how recommendations can understand that.",
 
   // Your photo: put a file in the images folder, then write its name here.
-  photo: "images/profile.svg",            // e.g. "images/anna.jpg"
+  photo: "images/profile_picture.jpeg",            // e.g. "images/anna.jpg"
 
   // Pictures in the flower centers. Use "" for an empty flower.
   flowers: {
-    homeSticker: "images/red-panda.svg",  // small one next to your photo
     about:       "images/turtle.svg",
     projects:    "images/apple.svg",
     contact:     "images/cookie.svg"
@@ -27,34 +26,36 @@ const SITE = {
       title: "Read Between the Tracks",
       text: "Exploring LLM-driven intent-based music recommendations.",
       where: "NLP4MusA 2026",
-      link: ""
+      link: "https://hcai.at/publications/2026_03_nlp4mus_eacl_readtracks/"
     },
     {
       title: "Closing the modality gap",
       text: "Single-branch network architectures to close the modality gap in multimodal recommendation.",
       where: "ACM Transactions on Recommender Systems, 2026",
-      link: ""
+      link: "https://hcai.at/publications/2025_09_tors_sibrar/"
     },
     {
       title: "Why context matters",
       text: "Exploring how musical context impacts user behavior, mood, and musical preferences.",
       where: "ACM UMAP 2025",
-      link: ""
+      link: "https://hcai.at/publications/2025_06_umap_context/"
     },
     {
       title: "Exim",
       text: "Exploring intent of music listening for retrieving user-generated playlists.",
       where: "ACM SIGIR CHIIR 2025",
-      link: ""
+      link: "https://hcai.at/publications/2025_04_chiir_exim/"
     },
     {
       title: "The halo of album covers",
       text: "Investigating music track liking in the halo of album covers.",
       where: "ISMIR 2025",
-      link: ""
+      link: "https://hcai.at/publications/2025_09_ismir_halo/"
     }
   ],
 
   contact: "Research, a shared project, or a song I should hear.",
-  email: "anna@example.com"
+  webpage: "https://hcai.at/team/hausberger/",
+  webpageText: "Institute Webpage",
+  email: "anna.hausberger@jku.at"
 };
