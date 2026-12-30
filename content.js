@@ -1,9 +1,8 @@
 // EVERYTHING YOU NORMALLY WANT TO CHANGE IS IN THIS FILE.
 // Keep the quotes and commas as they are.
 const SITE = {
-  name: "Who is Anna?",
-  intro: "I research why we listen to music, and how recommendations can understand that.",
-
+  name: "Who is Anna (Hausberger)?",
+  intro: "I research why we listen to music and how recommender systems can understand it. I also turn research into interactive experiences, from planning to visualization.",
   // Your photo: put a file in the images folder, then write its name here.
   photo: "images/profile_picture.jpeg",            // e.g. "images/anna.jpg"
 
@@ -13,8 +12,7 @@ const SITE = {
     projects:    "images/apple.svg",
     contact:     "images/cookie.svg"
   },
-
-  about: "The same song can mean focus, comfort or a kitchen dance party. I study the context and intent behind listening, and use that to build better music recommendations.",
+  about: "The same song can mean focus, comfort or a kitchen dance party. I study the context and intent behind listening, explore how people perceive music and which patterns emerge, and use these insights to build better recommendations.",
   tags: ["Music recommenders", "Listening intent", "Mood & context", "LLMs", "Multimodal learning"],
   thesis: "Generating Context-based Music Playlists for Mood Regulation: An Approach Based on Contrastive Learning",
 
