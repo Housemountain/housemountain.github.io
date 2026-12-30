@@ -1,0 +1,42 @@
+:root{color-scheme:light;--cream:#f7f2df;--blue:#1231bd;--yellow:#f3b61f;--ink:#14215c;--paper:#fffcf0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--cream)}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--blue);display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:10px 8px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--blue);z-index:6}
+nav a{color:var(--cream);text-decoration:none;font:500 15px Fredoka,system-ui,sans-serif;padding:5px 12px;border-radius:30px}
+nav a:hover,nav a[aria-current="true"]{background:var(--yellow);color:var(--ink)}
+section{max-width:920px;margin:0 auto;padding:48px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px));scroll-margin-top:54px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:32px}
+.row>div{flex:1 1 300px;min-width:0}
+.row>.bloom{flex:1 1 240px}
+.bloom{max-width:340px;width:100%;margin:0 auto}
+.bloom svg{display:block;width:100%;height:auto;overflow:visible}
+.petals path{fill:var(--blue)}
+.pet{cursor:pointer;transform-box:fill-box;transform-origin:center}
+.wig{animation:wig .6s}
+@keyframes wig{25%{transform:rotate(-12deg)}55%{transform:rotate(10deg)}80%{transform:rotate(-5deg)}}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.15;color:var(--blue);margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(40px,9vw,68px)} h2{font-size:clamp(30px,6vw,44px)} h3{font-size:18px}
+#home,#say-hello{text-align:center}
+#home .bloom{max-width:390px;margin-bottom:20px}
+.intent{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.intent a{background:var(--paper);border:2px solid var(--blue);border-radius:30px;color:var(--ink);text-decoration:none;font-weight:700;padding:9px 16px}
+.intent a:hover{background:var(--yellow)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.tags li{background:var(--yellow);border-radius:30px;padding:3px 13px;font-weight:700;font-size:14px}
+.card{background:var(--paper);border-radius:22px;padding:18px 20px;min-width:0}
+.card p{margin:0;font-size:14px}
+.card .where{margin-top:8px;font-weight:700;color:var(--blue)}
+.card a{color:var(--blue);font-weight:700;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px}
+#say-hello .bloom{max-width:270px}
+.mail{font:700 22px Fredoka,system-ui,sans-serif;overflow-wrap:anywhere}
+.mail a{color:var(--ink)}
+.copy{background:var(--blue);color:var(--cream);border:0;border-radius:30px;font:500 16px Fredoka,system-ui,sans-serif;padding:10px 22px;cursor:pointer}
+/* petal wiggle: change 5deg for more or less, .5s for speed */
+.bloom svg:hover .petals path{animation:petal .5s ease-in-out infinite}
+@keyframes petal{0%,100%{transform:rotate(0)}25%{transform:rotate(5deg)}75%{transform:rotate(-5deg)}}
+@media (prefers-reduced-motion:reduce){.bloom svg:hover .petals path{animation:none}html{scroll-behavior:auto}.wig{animation:none}}
